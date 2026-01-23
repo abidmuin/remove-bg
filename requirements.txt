@@ -20,7 +20,7 @@ packaging==25.0
 pillow==11.2.1
 platformdirs==4.3.8
 pooch==1.8.2
-protobuf==6.31.0
+protobuf==6.31.1
 PyMatting==1.1.13
 referencing==0.36.2
 rembg==2.0.66
