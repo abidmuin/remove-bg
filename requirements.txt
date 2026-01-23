@@ -32,4 +32,4 @@ sympy==1.14.0
 tifffile==2025.5.10
 tqdm==4.67.1
 typing_extensions==4.13.2
-urllib3==2.4.0
+urllib3==2.6.3
